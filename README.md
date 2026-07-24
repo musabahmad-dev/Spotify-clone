@@ -133,7 +133,7 @@ This project is licensed under the MIT License.
 **Musab Ahmad**
 
 - GitHub: https://github.com/musabahmad-dev
-- LinkedIn: 
+- LinkedIn: www.linkedin.com/in/musab-ahmad-716b61419
 
 ---
 
